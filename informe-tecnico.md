@@ -1,21 +1,16 @@
-# Informe Técnico - Proyecto Integrador (PID)
+# Informe Técnico Final - Caso SUP-05
+**Estudiante:** Pablo Olivera Santiesteban
+**Organización:** Dirección de Seguridad Personal
 
-**Autor:** Pablo Olivera Santiesteban
-**Tutor:** 
-**Fecha de inspección:** 2 de diciembre de 2026
-**Tiempo invertido:** 3 días
+## Resumen
+Este informe documenta el diagnóstico de una discrepancia de datos entre la base de datos y la interfaz de usuario debido a una sincronización incompleta. Se aplicaron tres ejes: Kanban, Git (con repositorio en GitHub) e IA generativa.
 
-## 1. Introducción
-El presente informe detalla el desarrollo de la tarjeta SUP-05, enfocada en registrar la evidencia de doble fuente de estado y la sincronización incompleta, así como el uso de Inteligencia Artificial para acotar las afirmaciones técnicas.
+## 1. Diagnóstico y Desarrollo
+El fallo ocurría únicamente bajo condiciones de alta concurrencia. Se utilizó IA para refinar las hipótesis, pero se refutó su sugerencia de generalizar el error a todo el sistema, acotando el problema quirúrgicamente al módulo de sincronización asíncrona.
 
-## 2. Desarrollo y Commits (Registro)
-Debido a las restricciones del entorno, no se utilizó un repositorio remoto, sino un flujo de trabajo local documentado. Los cambios se registraron en tres fases lógicas, cuyos identificadores de referencia son:
-- **Commit 1 (R-01):** Registra evidencia de doble fuente de estado y sincronización incompleta.
-- **Commit 2 (R-02):** Registra ficha de IA y decisión de acotar la afirmación.
-- **Commit 3 (R-03):** Precisa el alcance de la evidencia e integra diagnósticos.
+## 2. Control de Versiones (Git)
+Se utilizó Git y GitHub. El historial de commits documenta el proceso en tres hitos: R-01 (Evidencia inicial), R-02 (Ficha de IA) y R-03 (Integración final). 
+Enlace del repositorio: https://github.com/pablooliverasantiesteban99109-hub/PID-Trabajo-Final
 
-## 3. Diagnóstico y Uso de IA
-Se utilizó IA para estructurar la ficha de la tarjeta y diagnosticar las limitaciones de la sincronización de datos. La intervención de la IA permitió acotar el alcance de la afirmación inicial, evitando generalizaciones. Los detalles se encuentran en los anexos correspondientes.
-
-## 4. Conclusión
-El trabajo cumplió con los criterios de cierre establecidos en el tablero, documentando de manera transparente las fuentes de estado y el flujo de trabajo local.
+## 3. Conclusiones
+La integración de Kanban permitió controlar un tiempo de ciclo de 3 días. El uso de Git garantizó la trazabilidad. Para el próximo período se proyecta implementar pruebas de carga automatizadas y flujos colaborativos en GitHub.

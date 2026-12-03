@@ -1,9 +1,10 @@
 # Diagnóstico del Uso de IA
 
 ## Evaluación
-El uso de la IA fue fundamental para evitar sesgos cognitivos al momento de redactar el informe técnico. Se utilizó para:
-1. Estructurar el diagnóstico de Git (R-03).
-2. Refinar el alcance de la evidencia técnica.
+El uso de la IA fue fundamental como catalizador en la exploración inicial de hipótesis. Se utilizó para contrastar las afirmaciones técnicas iniciales.
 
 ## Limitaciones
-La IA no tuvo acceso al código fuente real, por lo que sus sugerencias se basaron en la descripción del problema. El criterio humano prevaleció para validar que el alcance acotado fuera realista y verificable.
+La IA tendía a generalizar el error. La supervisión crítica del ingeniero fue indispensable para descartar la generalización errónea y acotar exactamente la causa raíz al módulo de sincronización asíncrona bajo alta concurrencia.
+
+## Integración
+Esta decisión quedó documentada en el hito R-03 (Hash: a30388e), demostrando la aplicación del criterio experto frente a sistemas de IA.
